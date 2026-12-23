@@ -58,5 +58,5 @@ restoredockerpostgresql [--help] [--drop] [--kill] [--host <hostname>] [--contai
 
 ## Development
 
-Run `make check` with Docker to check shell scripts and Markdown.
+Run `make check` with Docker to check shell scripts, Markdown and Prettier formatting.
 No test suite or build check is declared.
